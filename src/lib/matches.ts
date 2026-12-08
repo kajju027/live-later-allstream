@@ -3,7 +3,7 @@
  * The feed is an external JSON file; every field is treated as optional.
  */
 
-export const FEED_URL = "https://sonujson-v7.pages.dev/Data/events/cricket.json";
+export const FEED_URL = "https://sonujson-v6.pages.dev/Data/events/allinone.json";
 export const STREAM_PROXY = "https://stream-sprout-proxy.lovable.app/api/proxy?u=";
 
 /** A match with no end time is treated as finished this long after kick-off. */
