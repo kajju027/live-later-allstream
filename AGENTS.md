@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Match data comes only from the external JSON feed via `src/lib/matches.ts` (normalise there, never in components) — the feed format is loose and changes.
+- The video player is Shaka Player 4.x loaded from its CDN at runtime inside `ShakaPlayer.tsx` — keeps it out of SSR and lets the version be pinned in one constant.
+- Overlays drawn on top of video use fixed light-on-dark CSS classes in `styles.css` — they must read the same over footage in both themes.
